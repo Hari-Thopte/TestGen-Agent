@@ -1,0 +1,32 @@
+Setup Instructions for TestGen Agent
+====================================
+
+1. Prerequisites:
+   - Python 3.10+
+   - Docker (optional but recommended for secure execution sandbox)
+
+2. Installation:
+   Navigate to the project directory and install the required dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. API Keys Configuration (Optional):
+   For the full "agentic" capabilities powered by LLMs, set your OpenAI API key as an environment variable:
+   - On Windows PowerShell: `$env:OPENAI_API_KEY="sk-..."`
+   - On Linux/macOS: `export OPENAI_API_KEY="sk-..."`
+   
+   If no API key is provided, the tool will fall back to a purely deterministic rule-based generator.
+
+4. Running the Dashboard (Recommended):
+   Start the interactive Streamlit UI using the following command:
+   ```bash
+   python -m streamlit run streamlit_app.py
+   ```
+   Then, open `http://localhost:8501` in your web browser.
+
+5. Running the CLI (Alternative):
+   If you prefer the command line, run:
+   ```bash
+   python main.py samples/math_complex.py --unsafe-local --write-tests test_math.py
+   ```

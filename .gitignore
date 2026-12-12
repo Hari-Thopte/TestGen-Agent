@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+.testgen/
+.pytest_cache/
+.hypothesis/
+.coverage
+coverage.json
